@@ -22,4 +22,6 @@ neural networks learn patterns from data
 
 Excited to build on this and move towards more complex models 🚀
 
+Special thanks to Andrej Karpathy
+
 #MachineLearning #DeepLearning #NLP #PyTorch #AI #LearningInPublic
